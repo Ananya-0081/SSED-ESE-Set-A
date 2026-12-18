@@ -1,3 +1,4 @@
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -15,7 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: bookstore-frontend:v2
+          image: ananya081/bookstore-frontend:v2
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
